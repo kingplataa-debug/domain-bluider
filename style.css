@@ -1,0 +1,132 @@
+/* Warna Neon Utama */
+:root {
+    --bg-dark: #0a0a0a;
+    --neon-blue: #00ffff;
+    --neon-pink: #ff00ff;
+    --neon-green: #00ff80;
+    --neon-yellow: #ffff00;
+    --neon-purple: #9d00ff;
+    --neon-red: #ff3366;
+    --glow-spread: 0 0 10px, 0 0 20px, 0 0 30px;
+}
+
+/* Base Style */
+body {
+    background-color: var(--bg-dark);
+    color: #f0f0f0;
+    font-family: 'Consolas', monospace; /* Font teknis ala neon */
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Efek Teks Neon */
+.neon-text-blue { text-shadow: var(--glow-spread) var(--neon-blue); color: var(--neon-blue); }
+.neon-text-pink { text-shadow: var(--glow-spread) var(--neon-pink); color: var(--neon-pink); }
+.neon-text-green { text-shadow: var(--glow-spread) var(--neon-green); color: var(--neon-green); }
+.neon-text-yellow { text-shadow: var(--glow-spread) var(--neon-yellow); color: var(--neon-yellow); }
+.neon-text-purple { text-shadow: var(--glow-spread) var(--neon-purple); color: var(--neon-purple); }
+.neon-text-red { text-shadow: var(--glow-spread) var(--neon-red); color: var(--neon-red); }
+
+/* Kartu Info Domain */
+.domain-info-card {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--neon-cyan);
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5); /* Border glow */
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding: 5px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+/* Input dan Tombol Neon */
+.neon-input {
+    background: #1a1a1a;
+    border: 1px solid var(--neon-pink);
+    color: #ffffff;
+    padding: 10px;
+    margin-right: 5px;
+    border-radius: 4px;
+    box-shadow: 0 0 5px var(--neon-pink);
+    transition: box-shadow 0.3s;
+}
+
+.neon-input:focus {
+    outline: none;
+    box-shadow: 0 0 8px var(--neon-blue), 0 0 15px var(--neon-blue);
+}
+
+.form-section .input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.domain-suffix {
+    color: #999;
+}
+
+.full-domain-preview {
+    font-size: 1.5em;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+    display: inline-block;
+}
+
+.neon-button {
+    background: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid;
+}
+
+/* Glow Tombol */
+.blue-glow { border-color: var(--neon-blue); color: var(--neon-blue); box-shadow: 0 0 10px var(--neon-blue); }
+.green-glow { border-color: var(--neon-green); color: var(--neon-green); box-shadow: 0 0 10px var(--neon-green); }
+
+.neon-button:hover {
+    color: var(--bg-dark) !important;
+    transform: scale(1.05);
+}
+
+.blue-glow:hover { background: var(--neon-blue); }
+.green-glow:hover { background: var(--neon-green); }
+
+/* Tabel DNS */
+.neon-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.neon-table th, .neon-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-table th {
+    background-color: rgba(0, 255, 255, 0.1); /* Latar belakang header semi-transparan */
+    color: var(--neon-cyan);
+}
+
+.api-zone-section .api-control {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
