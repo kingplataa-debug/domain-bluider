@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Subdomain Creator 🌐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="neon-text-blue">
+            <h1>✨ Subdomain Creator Hub ✨</h1>
+        </header>
+
+        <section class="domain-info-card">
+            <h2 class="neon-text-pink">Informasi Domain Induk</h2>
+            <div class="info-item">
+                <span class="label">Nama Domain:</span>
+                <span id="domainInduk" class="value neon-text-cyan">**exampledomainutama.com**</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Status Zone:</span>
+                <span id="zoneStatus" class="value neon-text-green">**AKTIF & TERHUBUNG**</span>
+            </div>
+        </section>
+
+        <main>
+            <section class="form-section">
+                <h2 class="neon-text-yellow">Buat Subdomain Baru</h2>
+                <div class="input-group">
+                    <input type="text" id="subdomainName" placeholder="Masukkan nama subdomain (mis. api, blog)" class="neon-input">
+                    <span class="domain-suffix">.**exampledomainutama.com**</span>
+                </div>
+                
+                <p class="preview-text">Preview Domain Lengkap:</p>
+                <div id="fullDomainPreview" class="full-domain-preview neon-text-purple">
+                    <span id="previewSubdomain">...</span>.exampledomainutama.com
+                </div>
+
+                <button id="createButton" class="neon-button blue-glow">BUAT SUBDOMAIN</button>
+            </section>
+
+            <section class="api-zone-section">
+                <h2 class="neon-text-red">Konfigurasi Zone API (DNS Record)</h2>
+                
+                <div class="api-control">
+                    <select id="recordType" class="neon-input">
+                        <option value="A">A Record (IP Address)</option>
+                        <option value="CNAME">CNAME Record (Alias)</option>
+                        <option value="TXT">TXT Record (Text Data)</option>
+                    </select>
+                    <input type="text" id="recordValue" placeholder="Nilai (mis. 192.0.2.1 atau target.api.com)" class="neon-input">
+                    <button id="addZoneButton" class="neon-button green-glow">TAMBAH ZONE</button>
+                </div>
+                
+                <h3 class="neon-text-cyan">Daftar Record DNS</h3>
+                <table id="dnsTable" class="neon-table">
+                    <thead>
+                        <tr>
+                            <th>Tipe</th>
+                            <th>Nama</th>
+                            <th>Nilai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
